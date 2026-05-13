@@ -1,17 +1,20 @@
- Project Description
-This repository contains my 100-day journey to becoming an enterprise-level software engineer.
+# Enterprise Software Engineering Bootcamp
 
-  Learning Goals
+## Project Description
+A 100-day hands-on learning journey to master enterprise software engineering —
+covering backend, frontend, databases, microservices, cloud, DevOps, and AI systems.
 
-- Understand system design
-- Learn backend & frontend development
-- Build scalable applications
+## Learning Goals
+- Build production-grade backend APIs with Node.js
+- Design scalable frontend applications with React & TypeScript
+- Understand distributed systems and microservices architecture
+- Deploy systems to cloud using Docker, Kubernetes & CI/CD
+- Integrate AI capabilities into enterprise applications
 
-  Project Structure
-
-- backend/ → server-side code
-- frontend/ → UI applications
-- docs/ → daily notes
-- architecture/ → diagrams
-- scripts/ → automation
-- experiments/ → testing concepts
+## Directory Structure
+├── backend/       # Backend services and APIs
+├── frontend/      # Frontend applications
+├── docs/          # Daily reflections and documentation
+├── architecture/  # System design diagrams
+├── scripts/       # Utility scripts
+└── experiments/   # Code experiments and practice
